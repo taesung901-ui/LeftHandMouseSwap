@@ -19,6 +19,13 @@ This AutoHotkey script automatically swaps mouse buttons when a specific (left-h
 - **AutoHotkey v1.1** 버전이 반드시 설치되어 있어야 합니다. (v2.0 버전과는 호환되지 않습니다.)
 - [AutoHotkey v1.1 다운로드](https://www.autohotkey.com)
 
+## 📥 Download / 다운로드
+[English]
+You can download the compiled executable (.exe) from the [Releases](https://github.com/taesung901-ui/LeftHandMouseSwap/releases) page.
+
+[Korean]
+컴파일된 실행 파일(.exe)은 [Releases](https://github.com/taesung901-ui/LeftHandMouseSwap/releases) 페이지에서 다운로드할 수 있습니다.
+
 ### Installation & Compilation / 설치 및 컴파일
 [English]
 1. Download `LeftHandMouseSwap_simple.ahk`.
